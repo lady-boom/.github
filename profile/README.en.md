@@ -4,7 +4,7 @@
 
 [**LadyBoom**](https://ladyboom.ua/) is a Ukrainian online store for women’s shoes.
 
-We build and maintain our website and the tools our team uses to manage inventory, process orders, and arrange deliveries. We’re also working on a mobile app.
+We build and maintain our website and the tools our team uses to manage inventory, process orders, and arrange deliveries.
 
 <a href="https://ladyboom.ua/">
   <img src="https://raw.githubusercontent.com/lady-boom/.github/main/profile/ladyboom-home.jpg" width="100%" alt="LadyBoom homepage">
